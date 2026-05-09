@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PremiumTech | L'Excellence Technologique</title>
+    <meta name="description" content="La référence de l'électronique haut de gamme en Afrique. Produits 100% authentiques, livraison express et garantie officielle.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons (Phosphor Icons for premium look) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ambient Background Glows -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="particles" id="particles"></div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <a href="#" class="logo">
+                <i class="ph-fill ph-hexagon"></i>
+                <span>NEXUS</span>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="nav-links">
+                <a href="#smartphones" class="nav-link">Smartphones</a>
+                <a href="#laptops" class="nav-link">Ordinateurs</a>
+                <a href="#gaming" class="nav-link">Gaming</a>
+                <a href="#accessories" class="nav-link">Accessoires</a>
+            </nav>
+
+            <!-- CTA Buttons -->
+            <div class="nav-actions">
+                <a href="#shop" class="btn btn-outline nav-btn-shop">Boutique</a>
+                <a href="https://wa.me/22890497541" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp nav-btn-wa">
+                    <i class="ph-fill ph-whatsapp-logo"></i>
+                    <span>Contact</span>
+                </a>
+                
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="mobile-nav">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay (Hidden by default, structure ready) -->
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+        <!-- Will be managed by JS later if needed for full site, keeping it clean for now -->
+    </div>
+
+    <!-- Main Hero Section -->
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-container">
+                
+                <!-- Left: Text Content -->
+                <div class="hero-content reveal">
+                    <div class="badge-premium">
+                        <i class="ph-fill ph-seal-check"></i>
+                        <span>N°1 de la Tech Premium</span>
+                    </div>
+                    
+                    <h1 id="hero-title" class="hero-title">
+                        L'Excellence Technologique.<br>
+                        <span class="text-gradient">La Confiance Absolue.</span>
+                    </h1>
+                    
+                    <p class="hero-subtitle">
+                        Découvrez une sélection exclusive de produits haut de gamme. Authentiques, garantis, et livrés chez vous en toute sécurité. L'expérience tech ultime commence ici.
+                    </p>
+                    
+                    <div class="hero-ctas">
+                        <a href="#shop" class="btn btn-primary btn-large">
+                            Découvrir la collection
+                            <i class="ph-bold ph-arrow-right"></i>
+                        </a>
+                        <a href="https://wa.me/22890497541" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-glow btn-large">
+                            <i class="ph-fill ph-whatsapp-logo"></i>
+                            Commander via WhatsApp
+                        </a>
+                    </div>
+                    
+                    <!-- Trust Elements -->
+                    <div class="trust-metrics">
+                        <div class="trust-item">
+                            <div class="trust-icon"><i class="ph-duotone ph-shield-check"></i></div>
+                            <span class="trust-text">100% Authentique</span>
+                        </div>
+                        <div class="trust-item">
+                            <div class="trust-icon"><i class="ph-duotone ph-rocket"></i></div>
+                            <span class="trust-text">Livraison Express</span>
+                        </div>
+                        <div class="trust-item">
+                            <div class="trust-icon"><i class="ph-duotone ph-certificate"></i></div>
+                            <span class="trust-text">Garantie Officielle</span>
+                        </div>
+                        <div class="trust-item">
+                            <div class="trust-icon"><i class="ph-duotone ph-lock-key"></i></div>
+                            <span class="trust-text">Paiement Sécurisé</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Visual Content -->
+                <div class="hero-visual reveal-right">
+                    <div class="visual-wrapper">
+                        <!-- Futuristic glowing rings behind product -->
+                        <div class="glow-ring ring-1"></div>
+                        <div class="glow-ring ring-2"></div>
+                        
+                        <!-- Product Composition -->
+                        <div class="product-showcase floating-animation">
+                            <!-- Premium Placeholder (Can be replaced with actual 3D render/PNG) -->
+                            <div class="device-mockup">
+                                <div class="device-screen">
+                                    <div class="device-reflection"></div>
+                                    <i class="ph-thin ph-aperture device-logo"></i>
+                                </div>
+                            </div>
+                            
+                            <!-- Floating accessory to add depth -->
+                            <div class="accessory-mockup floating-animation-delay">
+                                <i class="ph-fill ph-headphones"></i>
+                            </div>
+                        </div>
+                        
+                        <!-- Floating status card -->
+                        <div class="glass-card hero-status-card floating-card">
+                            <div class="card-icon"><i class="ph-fill ph-check-circle"></i></div>
+                            <div class="card-info">
+                                <span class="card-title">En Stock</span>
+                                <span class="card-desc">Livraison aujourd'hui</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- Social Proof & Trust Section -->
+        <section class="trust-section" id="trust" aria-labelledby="trust-title">
+            <div class="container">
+                <!-- Section Header -->
+                <div class="section-header reveal">
+                    <h2 id="trust-title" class="section-title">La Confiance de <br><span class="text-gradient">Milliers de Clients</span></h2>
+                    <p class="section-subtitle">Votre satisfaction est le moteur de notre excellence. Rejoignez la communauté de ceux qui ont fait le choix de la qualité sans compromis.</p>
+                </div>
+
+                <!-- Brand Logos Marquee -->
+                <div class="brands-marquee reveal">
+                    <div class="brands-track">
+                        <!-- We use text for logos, styled with custom fonts for a premium minimalist look, but typically these would be SVGs -->
+                        <div class="brand-item">APPLE</div>
+                        <div class="brand-item">SAMSUNG</div>
+                        <div class="brand-item">XIAOMI</div>
+                        <div class="brand-item">ASUS ROG</div>
+                        <div class="brand-item">JBL</div>
+                        <!-- Duplicate for infinite scroll loop -->
+                        <div class="brand-item" aria-hidden="true">APPLE</div>
+                        <div class="brand-item" aria-hidden="true">SAMSUNG</div>
+                        <div class="brand-item" aria-hidden="true">XIAOMI</div>
+                        <div class="brand-item" aria-hidden="true">ASUS ROG</div>
+                        <div class="brand-item" aria-hidden="true">JBL</div>
+                    </div>
+                </div>
+
+                <!-- Animated Stats Grid -->
+                <div class="stats-grid">
+                    <div class="stat-card glass-card reveal">
+                        <div class="stat-icon-wrapper"><i class="ph-duotone ph-users"></i></div>
+                        <div class="stat-number"><span class="counter" data-target="2500">0</span>+</div>
+                        <div class="stat-label">Clients Satisfaits</div>
+                    </div>
+                    <div class="stat-card glass-card reveal">
+                        <div class="stat-icon-wrapper"><i class="ph-duotone ph-package"></i></div>
+                        <div class="stat-number"><span class="counter" data-target="5000">0</span>+</div>
+                        <div class="stat-label">Commandes Livrées</div>
+                    </div>
+                    <div class="stat-card glass-card reveal">
+                        <div class="stat-icon-wrapper"><i class="ph-duotone ph-star"></i></div>
+                        <div class="stat-number"><span class="counter" data-target="98">0</span>%</div>
+                        <div class="stat-label">De Satisfaction</div>
+                    </div>
+                    <div class="stat-card glass-card reveal">
+                        <div class="stat-icon-wrapper"><i class="ph-duotone ph-headset"></i></div>
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Support Dédié</div>
+                    </div>
+                </div>
+
+                <!-- Proof Layout (Reviews + WhatsApp) -->
+                <div class="proof-layout">
+                    
+                    <!-- Customer Reviews -->
+                    <div class="testimonials">
+                        <div class="testimonial-card glass-card reveal">
+                            <div class="testi-header">
+                                <img src="https://ui-avatars.com/api/?name=Amadou+B&background=0051ff&color=fff&rounded=true" alt="Amadou B." class="testi-avatar" loading="lazy">
+                                <div class="testi-info">
+                                    <h4 class="testi-name">Amadou B.</h4>
+                                    <div class="testi-stars">
+                                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                                    </div>
+                                </div>
+                                <i class="ph-fill ph-quotes testi-quote-icon"></i>
+                            </div>
+                            <p class="testi-text">"Livraison ultra rapide de mon MacBook Pro. Produit scellé et authentique. L'accompagnement sur WhatsApp est vraiment pro et rassurant. C'est l'expérience premium que j'attendais."</p>
+                        </div>
+                        
+                        <div class="testimonial-card glass-card reveal">
+                            <div class="testi-header">
+                                <img src="https://ui-avatars.com/api/?name=Fatou+D&background=00e5ff&color=fff&rounded=true" alt="Fatou D." class="testi-avatar" loading="lazy">
+                                <div class="testi-info">
+                                    <h4 class="testi-name">Fatou D.</h4>
+                                    <div class="testi-stars">
+                                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                                    </div>
+                                </div>
+                                <i class="ph-fill ph-quotes testi-quote-icon"></i>
+                            </div>
+                            <p class="testi-text">"J'hésitais à commander un S24 Ultra en ligne, mais cette boutique a su lever tous mes doutes. Transparence totale, suivi en temps réel et produit garanti. Au top !"</p>
+                        </div>
+                    </div>
+
+                    <!-- Elegant WhatsApp Proof -->
+                    <div class="wa-proof-wrapper reveal-right">
+                        <div class="wa-glow-bg"></div>
+                        <div class="wa-interface glass-card">
+                            <div class="wa-header">
+                                <div class="wa-brand">
+                                    <div class="wa-avatar">
+                                        <i class="ph-fill ph-hexagon"></i>
+                                    </div>
+                                    <div class="wa-title">
+                                        <span class="wa-name">Service PremiumTech</span>
+                                        <span class="wa-status">En ligne</span>
+                                    </div>
+                                </div>
+                                <i class="ph-duotone ph-check-circle wa-verified"></i>
+                            </div>
+                            <div class="wa-body">
+                                <div class="msg-bubble msg-in">
+                                    <span class="msg-text">Bonjour Amadou, votre commande #PT-8492 est en route ! Notre livreur vous contactera d'ici 30 minutes. 📦✨</span>
+                                    <span class="msg-time">14:05</span>
+                                </div>
+                                <div class="msg-bubble msg-out">
+                                    <span class="msg-text">Super, merci pour la rapidité ! 🙏🏾</span>
+                                    <span class="msg-time">14:07</span>
+                                    <i class="ph-fill ph-checks msg-read"></i>
+                                </div>
+                                <div class="msg-bubble msg-out msg-photo">
+                                    <div class="msg-photo-placeholder">
+                                        <i class="ph-duotone ph-package"></i>
+                                        <span>Colis reçu</span>
+                                    </div>
+                                    <span class="msg-text">Bien reçu et scellé. L'appareil est magnifique. Merci l'équipe ! 🚀</span>
+                                    <span class="msg-time">14:45</span>
+                                    <i class="ph-fill ph-checks msg-read"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products Section -->
+        <section class="products-section" id="shop" aria-labelledby="products-title">
+            <div class="container">
+                <!-- Section Header -->
+                <div class="section-header reveal">
+                    <h2 id="products-title" class="section-title">Notre Sélection <span class="text-gradient">Premium</span></h2>
+                    <p class="section-subtitle">Découvrez l'élite de la technologie. Des performances brutes dans un design d'exception. Swipez pour explorer.</p>
+                </div>
+
+                <!-- Category Filters -->
+                <div class="category-filters reveal">
+                    <button class="filter-btn active" data-filter="all">Tout</button>
+                    <button class="filter-btn" data-filter="smartphones">Smartphones</button>
+                    <button class="filter-btn" data-filter="laptops">Ordinateurs</button>
+                    <button class="filter-btn" data-filter="gaming">Gaming</button>
+                    <button class="filter-btn" data-filter="audio">Audio</button>
+                </div>
+
+                <!-- Products Slider (Horizontal scroll on mobile, Grid on desktop) -->
+                <div class="products-slider reveal">
+                    
+                    <!-- Smartphones -->
+                    <!-- Product 1 -->
+                    <div class="product-card glass-card" data-category="smartphones">
+                        <div class="product-badges">
+                            <span class="badge badge-hot">Best Seller</span>
+                        </div>
+                        <div class="product-image-wrapper">
+                            <div class="product-glow"></div>
+                            <img src="https://images.unsplash.com/photo-1605236453806-6ff36851218e?auto=format&fit=crop&q=80&w=400&h=400" alt="iPhone 15 Pro Max" class="product-real-img" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Apple iPhone 15 Pro Max</h3>
+                            <div class="product-pricing">
+                                <span class="price-current">850,000 FCFA</span>
+                                <span class="price-old">1,000,000 FCFA</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn btn-outline btn-icon-only" aria-label="Ajouter au panier"><i class="ph-bold ph-shopping-cart"></i></button>
+                                <a href="https://wa.me/22890497541" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-glow btn-full"><i class="ph-fill ph-whatsapp-logo"></i><span>Commander</span></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card glass-card" data-category="smartphones">
+                        <div class="product-badges">
+                            <span class="badge badge-new">Nouveauté</span>
+                        </div>
+                        <div class="product-image-wrapper">
+                            <div class="product-glow"></div>
+                            <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&q=80&w=400&h=400" alt="Samsung Galaxy S24 Ultra" class="product-real-img" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Samsung Galaxy S24 Ultra</h3>
+                            <div class="product-pricing">
+                                <span class="price-current">800,000 FCFA</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn btn-outline btn-icon-only" aria-label="Ajouter au panier"><i class="ph-bold ph-shopping-cart"></i></button>
+                                <a href="https://wa.me/22890497541" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-glow btn-full"><i class="ph-fill ph-whatsapp-logo"></i><span>Commander</span></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card glass-card" data-category="smartphones">
+                        <div class="product-badges">
+                            <span class="badge badge-discount">-10%</span>
+                        </div>
+                        <div class="product-image-wrapper">
+                            <div class="product-glow"></div>
+                            <img src="https://images.unsplash.com/photo-1621330396173-e41b1cafd17f?auto=format&fit=crop&q=80&w=400&h=400" alt="Google Pixel 8 Pro" class="product-real-img" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Google Pixel 8 Pro</h3>
+                            <div class="product-pricing">
+                                <span class="price-current">650,000 FCFA</span>
+                                <span class="price-old">720,000 FCFA</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn btn-outline btn-icon-only" aria-label="Ajouter au panier"><i class="ph-bold ph-shopping-cart"></i></button>
+                                <a href="https://wa.me/22890497541" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-glow btn-full"><i class="ph-fill ph-whatsapp-logo"></i><span>Commander</span></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Laptops -->
+                    <!-- Product 4 -->
+                    <div class="product-card glass-card" data-category="laptops">
+                        <div class="product-badges">
+                            <span class="badge badge-hot">Premium</span>
+                        </div>
+                        <div class="product-image-wrapper">
+                            <div class="product-glow" style="background: radial-gradient(circle, rgba(0, 229, 255, 0.4) 0%, rgba(0,0,0,0) 70%);"></div>
+                            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&q=80&w=400&h=400" alt="MacBook Pro M3" class="product-real-img" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Apple MacBook Pro M3</h3>
+                            <div class="product-pricing">
+                                <span class="price-current">1,500,000 FCFA</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn btn-outline btn-icon-only" aria-label="Ajouter au panier"><i class="ph-bold ph-shopping-cart"></i></button>
+                                <a href="https://wa.me/22890497541" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-glow btn-full"><i class="ph-fill ph-whatsapp-logo"></i><span>Commander</span></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="product-card glass-card" data-category="laptops">
+                        <div class="product-badges">
+                            <span class="badge badge-discount">-15%</span>
+                        </div>
+                        <div class="product-image-wrapper">
+                            <div class="product-glow" style="background: radial-gradient(circle, rgba(255, 0, 85, 0.3) 0%, rgba(0,0,0,0) 70%);"></div>
+                            <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&q=80&w=400&h=400" alt="PC Gamer Alienware" class="product-real-img" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Dell Alienware M16</h3>
+                            <div class="product-pricing">
+                                <span class="price-current">1,200,000 FCFA</span>
+                                <span class="price-old">1,400,000 FCFA</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn btn-outline btn-icon-only" aria-label="Ajouter au panier"><i class="ph-bold ph-shopping-cart"></i></button>
+                                <a href="https://wa.me/22890497541" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-glow btn-full"><i class="ph-fill ph-whatsapp-logo"></i><span>Commander</span></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="product-card glass-card" data-category="laptops">
+                        <div class="product-image-wrapper">
+                            <div class="product-glow"></div>
+                            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&q=80&w=400&h=400" alt="Surface Laptop" class="product-real-img" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Microsoft Surface Studio</h3>
+                            <div class="product-pricing">
+                                <span class="price-current">1,050,000 FCFA</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn btn-outline btn-icon-only" aria-label="Ajouter au panier"><i class="ph-bold ph-shopping-cart"></i></button>
+                                <a href="https://wa.me/22890497541" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-glow btn-full"><i class="ph-fill ph-whatsapp-logo"></i><span>Commander</span></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Audio / Gaming / Accessories -->
+                    <!-- Product 7 -->
+                    <div class="product-card glass-card" data-category="audio">
+                        <div class="product-badges">
+                            <span class="badge badge-hot">Audio Pro</span>
+                        </div>
+                        <div class="product-image-wrapper">
+                            <div class="product-glow"></div>
+                            <img src="https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&q=80&w=400&h=400" alt="Sony WH-1000XM5" class="product-real-img" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Sony WH-1000XM5</h3>
+                            <div class="product-pricing">
+                                <span class="price-current">250,000 FCFA</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn btn-outline btn-icon-only" aria-label="Ajouter au panier"><i class="ph-bold ph-shopping-cart"></i></button>
+                                <a href="https://wa.me/22890497541" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-glow btn-full"><i class="ph-fill ph-whatsapp-logo"></i><span>Commander</span></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 8 -->
+                    <div class="product-card glass-card" data-category="gaming">
+                        <div class="product-image-wrapper">
+                            <div class="product-glow" style="background: radial-gradient(circle, rgba(255, 0, 85, 0.3) 0%, rgba(0,0,0,0) 70%);"></div>
+                            <img src="https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&q=80&w=400&h=400" alt="PS5" class="product-real-img" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">PlayStation 5 Slim</h3>
+                            <div class="product-pricing">
+                                <span class="price-current">450,000 FCFA</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn btn-outline btn-icon-only" aria-label="Ajouter au panier"><i class="ph-bold ph-shopping-cart"></i></button>
+                                <a href="https://wa.me/22890497541" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-glow btn-full"><i class="ph-fill ph-whatsapp-logo"></i><span>Commander</span></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 9 -->
+                    <div class="product-card glass-card" data-category="audio">
+                        <div class="product-badges">
+                            <span class="badge badge-discount">-5%</span>
+                        </div>
+                        <div class="product-image-wrapper">
+                            <div class="product-glow"></div>
+                            <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&q=80&w=400&h=400" alt="AirPods Pro" class="product-real-img" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Apple AirPods Pro 2</h3>
+                            <div class="product-pricing">
+                                <span class="price-current">180,000 FCFA</span>
+                                <span class="price-old">190,000 FCFA</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn btn-outline btn-icon-only" aria-label="Ajouter au panier"><i class="ph-bold ph-shopping-cart"></i></button>
+                                <a href="https://wa.me/22890497541" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-glow btn-full"><i class="ph-fill ph-whatsapp-logo"></i><span>Commander</span></a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Features / Advantages Section -->
+        <section class="advantages-section" id="advantages" aria-labelledby="advantages-title">
+            <!-- Ambient Glow -->
+            <div class="ambient-glow glow-3"></div>
+            
+            <div class="container">
+                <!-- Section Header -->
+                <div class="section-header reveal">
+                    <h2 id="advantages-title" class="section-title">L'Expérience <span class="text-gradient">Sans Compromis</span></h2>
+                    <p class="section-subtitle">Nous ne vendons pas seulement de la technologie. Nous vous garantissons une tranquillité d'esprit absolue, des garanties solides, et un service sur-mesure à chaque étape.</p>
+                </div>
+
+                <!-- Grid of Advantages -->
+                <div class="advantages-grid">
+                    
+                    <!-- Card 1 -->
+                    <div class="advantage-card glass-card reveal">
+                        <div class="adv-icon-wrapper">
+                            <div class="icon-glow"></div>
+                            <i class="ph-duotone ph-shield-check"></i>
+                        </div>
+                        <h3 class="adv-title">100% Authentique</h3>
+                        <p class="adv-text">Uniquement des appareils originaux scellés provenant des marques mondiales les plus réputées.</p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="advantage-card glass-card reveal" style="transition-delay: 0.1s">
+                        <div class="adv-icon-wrapper">
+                            <div class="icon-glow"></div>
+                            <i class="ph-duotone ph-rocket-launch"></i>
+                        </div>
+                        <h3 class="adv-title">Livraison Éclair</h3>
+                        <p class="adv-text">Une expédition rapide, sécurisée et entièrement suivie dans toute votre région pour un délai minimal.</p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="advantage-card glass-card reveal" style="transition-delay: 0.2s">
+                        <div class="adv-icon-wrapper">
+                            <div class="icon-glow"></div>
+                            <i class="ph-duotone ph-certificate"></i>
+                        </div>
+                        <h3 class="adv-title">Garantie Officielle</h3>
+                        <p class="adv-text">Votre investissement est protégé. Profitez de garanties constructeur complètes sur nos produits premium.</p>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="advantage-card glass-card reveal">
+                        <div class="adv-icon-wrapper">
+                            <div class="icon-glow"></div>
+                            <i class="ph-duotone ph-lock-key"></i>
+                        </div>
+                        <h3 class="adv-title">Paiement Sécurisé</h3>
+                        <p class="adv-text">Des transactions cryptées de bout en bout et l'utilisation des méthodes de paiement les plus fiables.</p>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="advantage-card glass-card reveal" style="transition-delay: 0.1s">
+                        <div class="adv-icon-wrapper">
+                            <div class="icon-glow"></div>
+                            <i class="ph-duotone ph-whatsapp-logo"></i>
+                        </div>
+                        <h3 class="adv-title">Assistance WhatsApp</h3>
+                        <p class="adv-text">Un contact humain et instantané. Posez vos questions et suivez votre commande en direct 24/7.</p>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="advantage-card glass-card reveal" style="transition-delay: 0.2s">
+                        <div class="adv-icon-wrapper">
+                            <div class="icon-glow"></div>
+                            <i class="ph-duotone ph-diamonds-four"></i>
+                        </div>
+                        <h3 class="adv-title">Standard Premium</h3>
+                        <p class="adv-text">De la première navigation au déballage luxueux de votre colis, une expérience pensée pour l'élite.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Promotions / Special Offers Section -->
+        <section class="promo-section" id="promotions" aria-labelledby="promo-title">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 id="promo-title" class="section-title">Offres <span class="text-gradient">Exclusives</span></h2>
+                    <p class="section-subtitle">Ne manquez pas ces opportunités limitées. La quintessence de la technologie à des conditions exceptionnelles.</p>
+                </div>
+
+                <div class="promo-grid">
+                    
+                    <!-- Main Hero Promo -->
+                    <div class="promo-card main-promo glass-card reveal">
+                        <!-- Left: Info & Timer -->
+                        <div class="promo-content">
+                            <div class="promo-badges">
+                                <span class="badge badge-hot pulse-animation">Vente Flash</span>
+                                <span class="badge badge-discount">-25%</span>
+                            </div>
+                            
+                            <h3 class="promo-title-main">Pack Ultimate Gaming Pro</h3>
+                            <p class="promo-desc">PC Gamer Ultra Hautes Performances + Équipement Pro. Une offre d'une rareté absolue, réservée aux passionnés.</p>
+                            
+                            <div class="promo-pricing">
+                                <span class="price-current highlight-price">1,200,000 FCFA</span>
+                                <span class="price-old">1,600,000 FCFA</span>
+                            </div>
+
+                            <!-- Countdown Timer -->
+                            <div class="countdown-timer">
+                                <div class="time-box">
+                                    <span class="time-num" id="cd-days">02</span>
+                                    <span class="time-label">Jours</span>
+                                </div>
+                                <span class="time-colon">:</span>
+                                <div class="time-box">
+                                    <span class="time-num" id="cd-hours">14</span>
+                                    <span class="time-label">Heures</span>
+                                </div>
+                                <span class="time-colon">:</span>
+                                <div class="time-box">
+                                    <span class="time-num" id="cd-minutes">45</span>
+                                    <span class="time-label">Min</span>
+                                </div>
+                                <span class="time-colon">:</span>
+                                <div class="time-box">
+                                    <span class="time-num time-num-accent" id="cd-seconds">00</span>
+                                    <span class="time-label">Sec</span>
+                                </div>
+                            </div>
+                            
+                            <a href="https://wa.me/22890497541" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-glow">
+                                <i class="ph-fill ph-whatsapp-logo"></i>
+                                <span>Réserver cette offre</span>
+                            </a>
+                        </div>
+                        
+                        <!-- Right: Visual -->
+                        <div class="promo-visual">
+                            <div class="promo-glow"></div>
+                            <img src="https://images.unsplash.com/photo-1600861194942-f883de0dfe96?auto=format&fit=crop&q=80&w=600&h=600" alt="Pack Gaming" class="promo-real-img" loading="lazy">
+                        </div>
+                    </div>
+
+                    <!-- Secondary Promos -->
+                    <div class="secondary-promos">
+                        
+                        <!-- Mini Promo 1 -->
+                        <div class="sec-promo glass-card reveal" style="transition-delay: 0.1s">
+                            <div class="sec-promo-visual">
+                                <div class="promo-glow"></div>
+                                <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&q=80&w=200&h=200" alt="Apple Watch Ultra" class="sec-real-img" loading="lazy">
+                            </div>
+                            <div class="sec-promo-content">
+                                <span class="badge badge-hot" style="width: fit-content; padding: 2px 8px; font-size: 0.7rem;">-10%</span>
+                                <h4>Apple Watch Ultra 2</h4>
+                                <div class="promo-pricing-small">
+                                    <span class="price-current">550,000 FCFA</span>
+                                </div>
+                                <a href="https://wa.me/22890497541" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Réserver <i class="ph-bold ph-arrow-right"></i></a>
+                            </div>
+                        </div>
+
+                        <!-- Mini Promo 2 -->
+                        <div class="sec-promo glass-card reveal" style="transition-delay: 0.2s">
+                            <div class="sec-promo-visual">
+                                <div class="promo-glow" style="background: radial-gradient(circle, rgba(0,229,255,0.3) 0%, rgba(0,0,0,0) 70%);"></div>
+                                <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&q=80&w=200&h=200" alt="AirPods Pro" class="sec-real-img" loading="lazy">
+                            </div>
+                            <div class="sec-promo-content">
+                                <span class="badge badge-new" style="width: fit-content; padding: 2px 8px; font-size: 0.7rem;">Offre Duo</span>
+                                <h4>AirPods Pro Gen 2</h4>
+                                <div class="promo-pricing-small">
+                                    <span class="price-current">180,000 FCFA</span>
+                                </div>
+                                <a href="https://wa.me/22890497541" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Réserver <i class="ph-bold ph-arrow-right"></i></a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Process & Payment Section -->
+        <section class="process-section" id="process" aria-labelledby="process-title">
+            <div class="ambient-glow glow-2" style="top: 50%; right: -10%;"></div>
+            
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 id="process-title" class="section-title">Achetez en Toute <span class="text-gradient">Sérénité</span></h2>
+                    <p class="section-subtitle">Un processus transparent, pensé pour votre confort et votre sécurité, de la décision jusqu'au déballage.</p>
+                </div>
+
+                <!-- 1. Order Timeline -->
+                <div class="timeline-container reveal">
+                    <!-- The connecting line -->
+                    <div class="timeline-line"></div>
+                    
+                    <div class="timeline-step">
+                        <div class="step-icon glass-card"><i class="ph-duotone ph-cursor-click"></i></div>
+                        <h4 class="step-title">1. Choisissez</h4>
+                        <p class="step-desc">Sélectionnez votre produit premium.</p>
+                    </div>
+                    
+                    <div class="timeline-step">
+                        <div class="step-icon glass-card"><i class="ph-duotone ph-whatsapp-logo"></i></div>
+                        <h4 class="step-title">2. Commandez</h4>
+                        <p class="step-desc">Validez via WhatsApp ou panier.</p>
+                    </div>
+                    
+                    <div class="timeline-step">
+                        <div class="step-icon glass-card"><i class="ph-duotone ph-moped"></i></div>
+                        <h4 class="step-title">3. Livraison</h4>
+                        <p class="step-desc">Expédition rapide et suivie.</p>
+                    </div>
+                    
+                    <div class="timeline-step">
+                        <div class="step-icon glass-card"><i class="ph-duotone ph-gift"></i></div>
+                        <h4 class="step-title">4. Profitez</h4>
+                        <p class="step-desc">Déballez votre nouveau bijou.</p>
+                    </div>
+                </div>
+
+                <!-- 2. Delivery & Payment Grid -->
+                <div class="logistics-grid">
+                    
+                    <!-- Payment Methods Card -->
+                    <div class="logistics-card glass-card reveal">
+                        <div class="logistics-icon"><i class="ph-duotone ph-shield-check"></i></div>
+                        <h3 class="logistics-title">Paiements Ultra-Sécurisés</h3>
+                        <p class="logistics-desc">Vos transactions sont protégées de bout en bout. Nous acceptons vos méthodes préférées.</p>
+                        
+                        <div class="payment-methods">
+                            <span class="pay-badge wave-badge"><i class="ph-fill ph-waves"></i> Wave</span>
+                            <span class="pay-badge orange-badge"><i class="ph-fill ph-phone-call"></i> Orange Money</span>
+                            <span class="pay-badge mtn-badge"><i class="ph-fill ph-device-mobile"></i> MTN MoMo</span>
+                            <span class="pay-badge"><i class="ph-fill ph-credit-card"></i> Visa / Mastercard</span>
+                            <span class="pay-badge cash-badge"><i class="ph-fill ph-money"></i> Paiement à la Livraison</span>
+                        </div>
+                    </div>
+
+                    <!-- Delivery Info Card -->
+                    <div class="logistics-card glass-card reveal" style="transition-delay: 0.1s">
+                        <div class="logistics-icon"><i class="ph-duotone ph-package"></i></div>
+                        <h3 class="logistics-title">Logistique Premium</h3>
+                        <p class="logistics-desc">Votre appareil de valeur mérite un traitement royal. Un emballage inviolable jusqu'à vos mains.</p>
+                        
+                        <ul class="delivery-list">
+                            <li><i class="ph-fill ph-check-circle text-gradient"></i> <span>Suivi en temps réel par SMS/WhatsApp</span></li>
+                            <li><i class="ph-fill ph-check-circle text-gradient"></i> <span>Emballage antichoc discret & scellé</span></li>
+                            <li><i class="ph-fill ph-check-circle text-gradient"></i> <span>Remise en main propre contre signature</span></li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <!-- 3. WhatsApp Support Banner -->
+                <div class="support-banner glass-card reveal">
+                    <div class="support-glow"></div>
+                    <div class="support-content">
+                        <h3>Vous préférez l'humain ?</h3>
+                        <p>Évitez les clics inutiles. Envoyez-nous directement un message pour toute commande, conseil ou vérification de stock. Réponse en - de 5 minutes.</p>
+                    </div>
+                    <a href="https://wa.me/22890497541" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-glow btn-large">
+                        <i class="ph-fill ph-whatsapp-logo"></i>
+                        <span>Discuter avec un Conseiller</span>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section" id="faq" aria-labelledby="faq-title">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 id="faq-title" class="section-title">Tout Ce Que Vous Devez <span class="text-gradient">Savoir</span></h2>
+                    <p class="section-subtitle">Les réponses claires à vos questions les plus fréquentes pour commander en toute tranquillité.</p>
+                </div>
+
+                <div class="faq-container reveal">
+                    
+                    <div class="faq-item glass-card">
+                        <button class="faq-question">
+                            <span>Vos produits sont-ils originaux ?</span>
+                            <i class="ph-bold ph-caret-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Oui, absolument. Tous nos produits sont 100% originaux, neufs et scellés. Nous nous approvisionnons uniquement auprès de fournisseurs officiels et certifiés.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item glass-card">
+                        <button class="faq-question">
+                            <span>Livrez-vous dans mon pays ou ma ville ?</span>
+                            <i class="ph-bold ph-caret-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Oui, nous livrons dans de nombreuses régions avec une expédition rapide, suivie et totalement sécurisée pour garantir l'arrivée de votre commande en parfait état.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item glass-card">
+                        <button class="faq-question">
+                            <span>Puis-je payer à la livraison ?</span>
+                            <i class="ph-bold ph-caret-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Selon votre localisation exacte (notamment dans la capitale), le paiement en espèces à la livraison (Cash on Delivery) est souvent disponible.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item glass-card">
+                        <button class="faq-question">
+                            <span>Quels sont les moyens de paiement acceptés ?</span>
+                            <i class="ph-bold ph-caret-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Nous acceptons Mobile Money, Orange Money, Wave, MTN MoMo, ainsi que les cartes Visa et MasterCard via notre portail sécurisé.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item glass-card">
+                        <button class="faq-question">
+                            <span>Que faire si mon produit a un problème ?</span>
+                            <i class="ph-bold ph-caret-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Votre tranquillité est primordiale. Nous offrons une garantie et un service après-vente dédié sur notre sélection de produits pour couvrir tout défaut de fabrication.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item glass-card">
+                        <button class="faq-question">
+                            <span>Puis-je commander directement via WhatsApp ?</span>
+                            <i class="ph-bold ph-caret-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Oui ! C'est même recommandé si vous souhaitez des conseils. Vous pouvez passer votre commande instantanément en discutant avec notre support WhatsApp.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section class="final-cta-section" id="final-cta" aria-labelledby="cta-title">
+            <div class="cta-glow-bg"></div>
+            <div class="container reveal">
+                <div class="cta-content glass-card">
+                    <h2 id="cta-title" class="section-title">Prêt à Passer au <span class="text-gradient">Niveau Supérieur ?</span></h2>
+                    <p class="cta-subtitle">Rejoignez des milliers de clients satisfaits. Profitez de nos produits originaux, livrés rapidement et en toute sécurité chez vous.</p>
+                    
+                    <div class="cta-buttons">
+                        <a href="#featured" class="btn btn-primary btn-large cta-btn-main">
+                            <span>Acheter Maintenant</span>
+                            <i class="ph-bold ph-arrow-right"></i>
+                        </a>
+                        <a href="https://wa.me/22890497541" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-glow btn-large cta-btn-whatsapp">
+                            <i class="ph-fill ph-whatsapp-logo"></i>
+                            <span>Discuter sur WhatsApp</span>
+                        </a>
+                    </div>
+                    
+                    <div class="cta-trust-badges">
+                        <span class="trust-badge"><i class="ph-fill ph-check-circle"></i> 100% Originaux</span>
+                        <span class="trust-badge"><i class="ph-fill ph-rocket"></i> Livraison Rapide</span>
+                        <span class="trust-badge"><i class="ph-fill ph-shield-check"></i> Paiement Sécurisé</span>
+                        <span class="trust-badge"><i class="ph-fill ph-certificate"></i> Garantie Incluse</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer glass-card">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand Info -->
+                <div class="footer-brand">
+                    <a href="#" class="logo footer-logo">
+                        <i class="ph-fill ph-circuitry"></i>
+                        <span>NEXUS</span>
+                    </a>
+                    <p class="footer-desc">L'élite de la technologie, livrée chez vous. Des appareils authentiques, des performances inégalées et un service premium pour l'Afrique francophone.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="ph-fill ph-facebook-logo"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="ph-fill ph-instagram-logo"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="ph-fill ph-twitter-logo"></i></a>
+                        <a href="#" class="social-link" aria-label="TikTok"><i class="ph-fill ph-tiktok-logo"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links">
+                    <h4 class="footer-title">Boutique</h4>
+                    <ul>
+                        <li><a href="#featured">Smartphones</a></li>
+                        <li><a href="#featured">Ordinateurs</a></li>
+                        <li><a href="#featured">Accessoires</a></li>
+                        <li><a href="#promotions">Offres Spéciales</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div class="footer-links">
+                    <h4 class="footer-title">Support</h4>
+                    <ul>
+                        <li><a href="#process">Livraison & Paiement</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#advantages">Garanties</a></li>
+                        <li><a href="#">Conditions de retour</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-contact">
+                    <h4 class="footer-title">Contact</h4>
+                    <ul class="contact-list">
+                        <li>
+                            <i class="ph-fill ph-map-pin"></i>
+                            <span>Dakar, Sénégal (Livraison Régionale)</span>
+                        </li>
+                        <li>
+                            <i class="ph-fill ph-envelope"></i>
+                            <a href="mailto:contact@nexus-tech.com">contact@nexus-tech.com</a>
+                        </li>
+                        <li>
+                            <i class="ph-fill ph-phone"></i>
+                            <a href="tel:+221770000000">+221 77 000 00 00</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 NEXUS Tech. Tous droits réservés.</p>
+                <div class="payment-icons">
+                    <i class="ph-fill ph-credit-card"></i>
+                    <i class="ph-fill ph-currency-circle-dollar"></i>
+                    <!-- Placeholder for local payment icons (Orange Money, Wave, etc.) -->
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
